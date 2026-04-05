@@ -1,7 +1,7 @@
 import warnings
 
 import pandas as pd
-from lightgbm import LGBMModel, LGBMClassifier
+from lightgbm import LGBMClassifier
 from sklearn.discriminant_analysis import LinearDiscriminantAnalysis, QuadraticDiscriminantAnalysis
 from sklearn.ensemble import RandomForestClassifier, GradientBoostingClassifier, AdaBoostClassifier
 from sklearn.linear_model import LogisticRegression, SGDClassifier
@@ -97,13 +97,3 @@ def test_data(X, y, *, test_size: float = .2, random_state: int = 42, scale_data
     results_df = results_df.sort_values('Accuracy', ascending=False)
     # Sıralanmış sonuçları döndür
     return results_df
-
-
-if __name__ == "__main__":
-    from sklearn.datasets import load_iris
-
-    iris = load_iris()
-    data = iris.data
-    target = iris.target
-    response = test_data(data, target, test_size=.3)
-    print(response)

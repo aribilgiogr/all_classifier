@@ -13,7 +13,12 @@ setup(
     long_description=long_desc,
     long_description_content_type='text/markdown',
     packages=find_packages(),
-    install_requires=['pandas', 'scikit-learn', 'xgboost', 'lightgbm'],
+    install_requires=[
+        'pandas',
+        'scikit-learn',
+        'xgboost',
+        'lightgbm'
+    ],
     license='MIT',
     classifiers=[
         'License :: OSI Approved :: MIT license',
@@ -21,5 +26,5 @@ setup(
         'Operating System :: OS Independent'
     ],
     python_requires='>=3.11',
-    url=''
+    url='https://github.com/aribilgiogr/all_classifier'
 )
